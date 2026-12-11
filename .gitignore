@@ -1,0 +1,18 @@
+# Compiled files
+*.o
+*.obj
+*.exe
+*.out
+playlist_simulator
+
+# Code::Blocks build folders and personal settings
+bin/
+obj/
+*.layout
+*.depend
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
